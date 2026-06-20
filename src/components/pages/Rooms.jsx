@@ -6,7 +6,7 @@ const ROOMS = [
   {
     name: "Standard Room",
     category: "room",
-    image: "/room/room4.webp",
+    image: "/aisha-homes/JAY_1075.JPG",
     size: 30,
     capacity: 2,
     price: 85,
@@ -20,7 +20,7 @@ const ROOMS = [
   {
     name: "Deluxe Room",
     category: "room",
-    image: "/room/room6.png",
+    image: "/aisha-homes/JAY_1098.JPG",
     size: 55,
     capacity: 2,
     price: 145,
@@ -34,7 +34,7 @@ const ROOMS = [
   {
     name: "Ground Floor Apartment",
     category: "apartment",
-    image: "/room/room5.png",
+    image: "/aisha-homes/JAY_1100.JPG",
     size: 70,
     capacity: 4,
     price: 240,
@@ -48,7 +48,7 @@ const ROOMS = [
   {
     name: "Upper Floor Apartment",
     category: "apartment",
-    image: "/room/room7.png",
+    image: "/aisha-homes/JAY_1109.JPG",
     size: 120,
     capacity: 6,
     price: 360,
@@ -81,6 +81,7 @@ function RoomCard({ name, description, image, size, capacity, price }) {
         <img
           src={image}
           alt={name}
+          loading="lazy"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-linear-to-t from-black/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />

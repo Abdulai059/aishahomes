@@ -55,7 +55,7 @@ export default function MeetingSection() {
               data-aos-delay="300"
             >
               <img
-                src="/images/ah8.jpeg"
+                src="/aisha-homes/JAY_1116.JPG"
                 alt="Conference room"
                 className="w-full h-48 md:h-64 object-cover rounded-3xl"
               />

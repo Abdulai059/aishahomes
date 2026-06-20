@@ -7,6 +7,7 @@ const categories = [
   "Pool & Spa",
   "Dining",
   "Events",
+  "Aisha Homes",
 ];
 
 const galleryItems = [
@@ -94,18 +95,95 @@ const galleryItems = [
     desc: "Purify the senses",
     img: "/images/ah10.jpeg",
   },
+  // Aisha Homes photo shoot
+  { id: 13, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1067.JPG" },
+  { id: 14, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1071.JPG" },
+  { id: 15, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1075.JPG" },
+  { id: 16, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1077.JPG" },
+  { id: 17, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1078 (1).JPG" },
+  { id: 18, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1078.JPG" },
+  { id: 19, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1079.JPG" },
+  { id: 20, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1080.JPG" },
+  { id: 21, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1081.JPG" },
+  { id: 22, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1082.JPG" },
+  { id: 23, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1083.JPG" },
+  { id: 24, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1084.JPG" },
+  { id: 25, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1086.JPG" },
+  { id: 26, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1087.JPG" },
+  { id: 27, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1088.JPG" },
+  { id: 28, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1090.JPG" },
+  { id: 29, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1091.JPG" },
+  { id: 30, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1094.JPG" },
+  { id: 31, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1095.JPG" },
+  { id: 32, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1097.JPG" },
+  { id: 33, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1098 (Copy).JPG" },
+  { id: 34, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1098.JPG" },
+  { id: 35, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1099.JPG" },
+  { id: 36, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1100.JPG" },
+  { id: 37, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1101.JPG" },
+  { id: 38, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1102.JPG" },
+  { id: 39, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1103.JPG" },
+  { id: 40, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1104.JPG" },
+  { id: 41, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1105.JPG" },
+  { id: 42, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1106.JPG" },
+  { id: 43, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1107.JPG" },
+  { id: 44, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1108.JPG" },
+  { id: 45, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1109.JPG" },
+  { id: 46, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1110.JPG" },
+  { id: 47, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1111.JPG" },
+  { id: 48, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1112.JPG" },
+  { id: 49, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1113.JPG" },
+  { id: 50, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1114.JPG" },
+  { id: 51, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1115.JPG" },
+  { id: 52, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1116.JPG" },
+  { id: 53, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1117.JPG" },
+  { id: 54, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1119.JPG" },
+  { id: 55, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1120.JPG" },
+  { id: 56, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1121.JPG" },
+  { id: 57, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1123.JPG" },
+  { id: 58, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1125.JPG" },
+  { id: 59, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1126.JPG" },
+  { id: 60, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1127.JPG" },
+  { id: 61, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1129.JPG" },
+  { id: 62, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1130.JPG" },
+  { id: 63, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1131.JPG" },
+  { id: 64, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1132.JPG" },
+  { id: 65, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1133.JPG" },
+  { id: 66, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1134.JPG" },
+  { id: 67, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1135.JPG" },
+  { id: 68, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1136.JPG" },
+  { id: 69, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1137.JPG" },
+  { id: 70, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1138.JPG" },
+  { id: 71, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1139.JPG" },
+  { id: 72, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1140.JPG" },
+  { id: 73, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1141.JPG" },
+  { id: 74, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1142.JPG" },
+  { id: 75, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1143.JPG" },
+  { id: 76, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1144.JPG" },
+  { id: 77, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1145.JPG" },
+  { id: 78, category: "Aisha Homes", title: "Aisha Homes", desc: "", img: "/aisha-homes/JAY_1146.JPG" },
 ];
+
+const PAGE_SIZE = 34;
 
 export default function GalleryPage() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [lightbox, setLightbox] = useState(null);
   const [visible, setVisible] = useState({});
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const refs = useRef({});
 
   const filtered =
     activeCategory === "All"
       ? galleryItems
       : galleryItems.filter((i) => i.category === activeCategory);
+
+  const displayed = filtered.slice(0, visibleCount);
+  const hasMore = visibleCount < filtered.length;
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [activeCategory]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -120,7 +198,7 @@ export default function GalleryPage() {
     );
     Object.values(refs.current).forEach((el) => el && observer.observe(el));
     return () => observer.disconnect();
-  }, [filtered]);
+  }, [displayed]);
 
   const navigate = (dir) => {
     const idx = filtered.findIndex((i) => i.id === lightbox.id);
@@ -129,7 +207,7 @@ export default function GalleryPage() {
 
   return (
     <div className="min-h-screen text-stone-100">
-      <div className="relative flex items-center justify-center overflow-hidden md:h-[50vh] h-[40vh]">
+      <div className="relative flex items-center justify-center overflow-hidden md:h-[40vh] h-[30vh]">
         <img
           src="/images/ah12.jpeg"
           alt="Aisha Homes Gallery"
@@ -182,11 +260,11 @@ export default function GalleryPage() {
       </div>
 
       <p className="text-center text-xs tracking-widest text-blue-900/70 pb-6">
-        {filtered.length} images
+        {displayed.length} of {filtered.length} images
       </p>
 
-      <div className="masonry max-w-7xl mx-auto px-6 pb-24">
-        {filtered.map((item, i) => (
+      <div className="masonry max-w-7xl mx-auto px-6 pb-12">
+        {displayed.map((item, i) => (
           <div
             key={item.id}
             data-id={item.id}

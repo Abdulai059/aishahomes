@@ -2,38 +2,37 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
-    // Enable code splitting
+    // Inline small assets (< 4kb) as base64 to save round-trips
+    assetsInlineLimit: 4096,
     rollupOptions: {
       output: {
         manualChunks: {
           vendor: ["react", "react-dom"],
           router: ["react-router", "react-router-dom"],
           ui: ["lucide-react", "@heroicons/react"],
-          utils: ["aos", "html2canvas", "jspdf", "pdfmake"],
+          // Keep heavy PDF/print libs out of the main bundle
+          pdf: ["html2canvas", "jspdf", "pdfmake", "react-to-pdf"],
+          query: ["@tanstack/react-query"],
         },
       },
     },
-    // Optimize chunks
     chunkSizeWarningLimit: 1000,
-    // Enable compression
     minify: "terser",
     terserOptions: {
       compress: {
         drop_console: true,
         drop_debugger: true,
+        // Remove dead code
+        passes: 2,
       },
     },
   },
-  // Optimize dev server
   server: {
     hmr: true,
-    open: true,
   },
-  // Optimize preview
   preview: {
     port: 4173,
   },

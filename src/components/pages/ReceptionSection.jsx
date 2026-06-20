@@ -40,7 +40,7 @@ function ReceptionSection() {
             data-aos-duration="1200"
           >
             <img
-              src="/images/ah6.jpeg"
+              src="/aisha-homes/JAY_1067.JPG"
               alt="Reception area"
               className="w-full h-80 md:h-full object-cover"
             />

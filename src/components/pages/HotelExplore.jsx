@@ -38,6 +38,7 @@ export default function HotelExplore() {
                 <img
                   src="/images/ah11.jpeg"
                   alt="Hotel Reception"
+                  loading="lazy"
                   className="w-full h-64 md:w-150 md:h-90 object-cover rounded-lg shadow-lg"
                 />
               </div>
@@ -51,6 +52,7 @@ export default function HotelExplore() {
                 <img
                   src="/images/ah0.jpeg"
                   alt="Hotel Rooftop"
+                  loading="lazy"
                   className="w-full h-40 md:h-56 object-cover rounded-lg shadow-lg"
                 />
               </div>
