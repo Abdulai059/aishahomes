@@ -36,7 +36,7 @@ function App() {
 
   return (
     <Router>
-      <Suspense fallback={<LoadingSpinner />}>
+      {/* <Suspense fallback={<LoadingSpinner />}> */}
         <Routes>
           <Route element={<Layout />}>
             {routes.map(({ path, element }) => (
@@ -44,7 +44,7 @@ function App() {
             ))}
           </Route>
         </Routes>
-      </Suspense>
+      {/* </Suspense> */}
     </Router>
   );
 }

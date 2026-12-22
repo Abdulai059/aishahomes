@@ -7,10 +7,12 @@ import ReceptionSection from "./ReceptionSection";
 import RestaurantSection from "./RestaurantSection.";
 import Rooms from "./Rooms";
 import FindUs from "./FindUs";
+import Maintance from "./Maintance";
 
 export default function HomePage() {
   return (
     <div className="min-h-screen w-full bg-background font-sans antialiased selection:bg-primary selection:text-primary-foreground">
+     
       <Hero />
       <HotelExplore />
       <Rooms />
