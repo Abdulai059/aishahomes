@@ -5,15 +5,15 @@ const Maintance = () => {
     <div>
       <section class="relative w-full lg:my-0 my-24 min-h-screen">
         <div class="justify-end items-center flex lg:flex-row flex-col lg:gap-0 gap-10">
-          <div className="mb-2 flex justify-center bg-white rounded-lg p-4 border border-gray-200">
-            <img
-              src="/logo/logo1.jpeg"
-              alt="Aisha Homes logo"
-              className="h-28 sm:h-28 w-auto object-contain"
-            />
-          </div>
           <div class="lg:w-2/3 md:pr-14 pr-5 md:pl-28 pl-5 flex-col justify-center items-center lg:gap-24 gap-12 flex lg:h-screen w-full">
             <div class="w-full flex-col justify-center items-center gap-10 flex">
+              <div className="mb-2 flex justify-center bg-white rounded-lg p-4 border border-gray-200">
+                <img
+                  src="/logo/logo1.jpeg"
+                  alt="Aisha Homes logo"
+                  className="h-28 sm:h-28 w-auto object-contain"
+                />
+              </div>
               <div class="w-full flex-col justify-start items-center gap-2.5 flex">
                 <h2 class="text-center text-gray-800 text-3xl font-bold font-manrope leading-normal">
                   Aisha Homes is coming back soon!
